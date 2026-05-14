@@ -1,7 +1,11 @@
 from
 
-def sumar (a, b):
+def sumar (a, b)
     return a + b
+
+num1 = 1
+num2 = 3
+
 
 def main ():
     print("Calculadora en Python")
